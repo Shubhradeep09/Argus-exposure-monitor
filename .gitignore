@@ -1,0 +1,31 @@
+# Scan results and local databases (contain company findings)
+data/
+*.db
+*.sqlite3
+
+# Secrets and tokens
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and archives
+*.log
+*.zip
