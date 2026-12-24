@@ -1,0 +1,5 @@
+# All values here are made up for testing
+AWS_ACCESS_KEY_ID=AKIAFAKEFAKEFAKE1234
+contact=ravi.test@examplefinance.in
+server=203.0.113.25
+unrelated=198.51.100.7 someone@notexamplefinance.in
